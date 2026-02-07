@@ -1,0 +1,33 @@
+Prompt para Explicar el Proyecto "Pastillero 3D" (pastillero)
+
+Descripción General:
+Este proyecto es una aplicación web interactiva que simula un pastillero 3D para pacientes. Permite a los usuarios visualizar, gestionar y recibir recordatorios sobre la toma de medicamentos, con una interfaz atractiva y realista. El sistema está diseñado para que los doctores puedan asignar medicamentos a los compartimentos del pastillero, y los pacientes puedan ver solo las pastillas que les corresponden.
+
+Tecnologías Utilizadas:
+- PHP: Backend para gestión de usuarios, sesiones, medicamentos y lógica de asignación.
+- Three.js (r128): Renderizado 3D del pastillero y las pastillas en el navegador.
+- HTML/CSS: Estructura y estilos de la interfaz de usuario.
+- JavaScript: Lógica de interacción, controles 3D y alarmas.
+
+Características Principales:
+1. Pastillero 3D realista con 9 compartimentos, colores suaves y bordes redondeados.
+2. Las pastillas solo aparecen en los compartimentos si han sido asignadas por un doctor.
+3. Cada pastilla tiene color y cantidad según la prescripción médica.
+4. Sistema de alarmas y recordatorios para la toma de medicamentos.
+5. Panel de paciente y panel de doctor para gestión y visualización.
+6. Código optimizado para compatibilidad con Three.js r128 (solo geometrías básicas).
+
+Estructura de Archivos:
+- patient/index.php: Archivo principal del panel de paciente. Contiene el código PHP, HTML, CSS y JavaScript para el pastillero 3D y la lógica de usuario.
+- Otros archivos: (no detallados aquí) pueden incluir paneles de doctor, scripts de backend, y recursos estáticos.
+
+Resumen del Flujo:
+- El doctor asigna medicamentos a los compartimentos del pastillero.
+- El paciente accede a su panel y visualiza el pastillero 3D, viendo solo las pastillas asignadas.
+- El sistema muestra alarmas y recordatorios según la programación médica.
+
+Objetivo:
+Brindar una experiencia visual y funcional que ayude a los pacientes a recordar y organizar su medicación, facilitando la comunicación y el control médico.
+
+---
+Este prompt puede usarse para documentar, presentar o pedir mejoras sobre el proyecto "Pastillero 3D" (pastillero).
